@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.solagotchi",
+    "sha256_cert_fingerprints": [
+      "76:96:D5:8A:BD:7F:99:CB:2E:E7:B6:90:FD:48:3C:52:2F:16:20:26:DC:43:1D:18:ED:29:E6:E2:7A:04:D3:A3"
+    ]
+  }
+}]

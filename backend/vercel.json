@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/.well-known/assetlinks.json",
+      "destination": "/api/identity"
+    },
+    {
+      "source": "/markets",
+      "destination": "/api/market?kind=markets"
+    },
+    {
+      "source": "/tokens/:ids",
+      "destination": "/api/market?kind=tokens&ids=:ids"
+    }
+  ]
+}
