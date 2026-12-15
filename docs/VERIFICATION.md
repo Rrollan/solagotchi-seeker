@@ -46,7 +46,7 @@ The wallet approval flow is a separate manual test using the signed release. The
 
 - The app reads mainnet data. The release check made no mainnet transfer or fiat purchase. Payment execution was tested on LiteSVM. Buy opens a third-party provider.
 - The on-device wallet is experimental and has not undergone an independent security audit. Use an empty account. Never import a recovery phrase.
-- We tested the external flow with Solana Mobile Fake Wallet. Physical Seeker features, access with individual third-party wallets, camera, NFC hardware and background scheduling still need hardware-specific checks.
+- I tested the external wallet flow with Solana Mobile Fake Wallet. Physical Seeker features, access with individual third-party wallets, camera, NFC hardware and background scheduling still need hardware-specific checks.
 - The public RPC and public market endpoints can throttle traffic. The widget uses best-effort Android scheduling. A verification or availability problem should be resolved before approving anything.
 
 [Price data by CoinGecko](https://www.coingecko.com/) · [On-chain data provided by GeckoTerminal](https://www.geckoterminal.com/) · [Back to Solagotchi](../README.md)

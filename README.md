@@ -63,6 +63,6 @@ The default build uses the hosted proxy. **No keys are needed.** [Server configu
 
 ## Built for Long Tail
 
-We started with the official [Solana Mobile Kotlin Compose minimal template](https://templates.solanamobile.com/) using `npx solana-mobile@latest create`. During the hackathon after December 1, 2026, we developed the portfolio engine, proxy, animated gecko, widgets, scanner, alerts, wallet challenge, payments, growth system and games. This is a clean release snapshot for the [Seeker Mobile track](https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data).
+I started with the official [Solana Mobile Kotlin Compose minimal template](https://templates.solanamobile.com/) using `npx solana-mobile@latest create`. During the hackathon, after December 1, 2026, I worked on Solagotchi’s portfolio tracking, animated gecko and Android widgets. This release also includes the market data proxy, scanner, alerts, wallet challenge, payments, growth system and games. This is a clean release snapshot for the [Seeker Mobile track](https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data).
 
 [Player guide and privacy](docs/GUIDE.md) · [Wallet walkthrough](docs/WALLET.md) · [Setup and testing](docs/SETUP.md) · [Release verification](docs/VERIFICATION.md) · [Nunito license](docs/Nunito-OFL.txt)

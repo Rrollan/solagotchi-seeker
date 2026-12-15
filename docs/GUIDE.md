@@ -7,14 +7,14 @@
 Tap **Market → 24h impact**. Compare the USD contribution of each token, then tap one to see its chart. The biggest percentage drop and the biggest dollar loss can come from different holdings.
 
 - **Price alert** tracks one held token at a time. Choose a rise or fall of 2%, 5% or 10% over a rolling day. An existing crossing can trigger immediately. Tap the Android notification for the saved quote, chart when available and dollar impact. The button below opens the current asset. The demo uses live prices with sample quantities.
-- **Breakdown** can separate market moves from changes in holdings between two complete, dated wallet checks up to a day apart. We apply price changes to earlier quantities, then value the difference in quantities at the latest prices. That second figure can include transfers, fees and swaps. We skip the comparison if a position disappears without a current quote. It is a local comparison, not an accounting history.
+- **Breakdown** can separate market moves from changes in holdings between two complete, dated wallet checks up to a day apart. Solagotchi applies price changes to earlier quantities, then values the difference in quantities at the latest prices. That second figure can include transfers, fees and swaps. The app skips the comparison if a position disappears without a current quote. It is a local comparison, not an accounting history.
 - **Market data** comes from CoinGecko and GeckoTerminal. Alerts use available fresh quotes. The Android background job requests checks roughly every 30 minutes. Connectivity, Doze and Android limits can delay or skip crossings.
 
 ## Prices and moods
 
 [Price data by CoinGecko](https://www.coingecko.com/) · [On-chain data provided by GeckoTerminal](https://www.geckoterminal.com/)
 
-The Android client uses our [deployed proxy](https://solagotchi-pip.vercel.app/markets). The source is in [backend/api/market.js](../backend/api/market.js). Only the server reads optional API keys.
+The Android client uses the [deployed proxy](https://solagotchi-pip.vercel.app/markets). The source is in [backend/api/market.js](../backend/api/market.js). Only the server reads optional API keys.
 
 | Request | Role |
 | --- | --- |
@@ -23,7 +23,7 @@ The Android client uses our [deployed proxy](https://solagotchi-pip.vercel.app/m
 
 If the pool service is rate-limited, scanning a known mint can fall back to a CoinGecko market quote less than two minutes old. This result is labeled Market and contains no pool reserve. A pool-only mint may be unavailable.
 
-For the **current** quantity of each token with usable 24h data, we reconstruct its prior value by dividing today's value by one plus its fractional return. We compare the two sums and report the biggest absolute dollar contribution. Missing history is excluded and partial coverage is disclosed. Replay uses the last 24 hourly samples plus the latest quote, only for complete series. It compares each point to the first. Sampling times may lag. Neither calculation reconstructs transfers, cost basis or realized P&L.
+For the **current** quantity of each token with usable 24h data, the app estimates its prior value by dividing today's value by one plus its fractional return. It compares the two totals and reports the biggest absolute dollar contribution. Missing history is excluded and partial coverage is disclosed. Replay uses the last 24 hourly samples plus the latest quote, only for complete series. It compares each point to the first. Sampling times may lag. Neither calculation reconstructs transfers, cost basis or realized P&L.
 
 A newly seen mint gets the magnifier. With no available quotes Pip rests. A storm takes priority when at least 45% of priced wallet value meets any of these conditions — absolute daily move ≥8%, high/low range ≥12% or reported reserves below USD 100,000. Otherwise a rise of at least 1% brings sun, a drop of at least 1% brings a blanket, and smaller moves bring calm. These are game rules. Unknown metrics do not establish safety. See [World.kt](../app/src/main/java/com/solagotchi/World.kt).
 
