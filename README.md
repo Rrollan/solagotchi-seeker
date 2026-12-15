@@ -6,7 +6,7 @@
 
 Pip is a pocket gecko for Solana. He reacts to your holdings on the Android home screen. Tap through to see what changed and how much each token contributed.
 
-**[Meet Pip on the website](https://rrollan.github.io/solagotchi-seeker/)** &nbsp; · &nbsp; **[Download the signed APK](https://github.com/Rrollan/solagotchi-seeker/releases/download/v1.6.0/Solagotchi-1.6.0.apk)** &nbsp; · &nbsp; **[Try the wallet flow](docs/WALLET.md)** &nbsp; · &nbsp; **[Test results](docs/VERIFICATION.md)**
+**[Meet Pip on the website](https://rrollan.github.io/solagotchi-site/)** &nbsp; · &nbsp; **[Download the signed APK](https://github.com/Rrollan/solagotchi-seeker/releases/download/v1.6.0/Solagotchi-1.6.0.apk)** &nbsp; · &nbsp; **[Try the wallet flow](docs/WALLET.md)** &nbsp; · &nbsp; **[Test results](docs/VERIFICATION.md)**
 
 Android 8+ &nbsp; · &nbsp; Kotlin & Jetpack Compose &nbsp; · &nbsp; Solana mainnet &nbsp; · &nbsp; v1.6.0
 
